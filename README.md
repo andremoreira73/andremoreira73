@@ -4,24 +4,26 @@ Welcome! I'm a theoretical physicist by training who spent a significant part of
 
 I co-founded [**lyfX.ai**](https://www.lyfx.ai), where we help organizations in the process industries — chemicals, fertilizer, energy — integrate Data and AI solutions that deliver measurable results.
 
-Most of my work lives in private repos (client projects, proprietary tools), but here's what I can share:
-
 ### What I'm building
 
-- **Claude Code skills & agents** — Battle-tested skills that turn Claude into a specialized business assistant ([Useful-Skills-from-lyfX](https://github.com/andremoreira73/Useful-Skills-from-lyfX))
-- **MessMiner** — Agents that turn nightmare Excel sheets into organized, structured data ([messminer](https://github.com/andremoreira73/messminer))
-- **Curated prompts** — Refined through daily professional use across multiple LLMs ([prompt_collection](https://github.com/andremoreira73/prompt_collection))
+Most of my day-to-day work is in private repos — real tools for real industrial problems:
 
-### What else you'll find here
+- **Process flow diagram analysis** — AI that reads and interprets PFDs and block flow diagrams for engineering workflows
+- **Equipment databases** — Structured knowledge bases for industrial plant equipment
+- **Asset management tools** — Helping organizations get a grip on their physical assets with data and AI
+- **AI-assisted document generation** — Turning messy industrial data into polished deliverables
 
+If any of that sounds relevant to your work, let's talk.
+
+### Open source & public projects
+
+- **[Useful-Skills-from-lyfX](https://github.com/andremoreira73/Useful-Skills-from-lyfX)** — Battle-tested Claude Code skills for market research, LinkedIn posts, and corporate design
+- **[messminer](https://github.com/andremoreira73/messminer)** — Agents that turn nightmare Excel sheets into organized, structured data
+- **[prompt_collection](https://github.com/andremoreira73/prompt_collection)** — Curated prompts refined through daily professional use across multiple LLMs
 - [GPT_comparison_2023](https://github.com/andremoreira73/GPT_comparison_2023) — Early systematic benchmark of GPT-3.5 vs GPT-4 using 355 German university-level questions
 - [curious_surfer_public](https://github.com/andremoreira73/curious_surfer_public) — Experimental multi-agent web scraping system (a vibe-coding adventure)
 - [lyfx_agents_public](https://github.com/andremoreira73/lyfx_agents_public) — A Django + LangGraph agent platform I built to learn the stack
 - Data analysis projects in [agriculture](https://github.com/andremoreira73/Data_analysis_soil_and_yield) and [field trials](https://github.com/andremoreira73/Data_analysis_pears) — where physics meets farming
-
-### Behind the scenes
-
-The private repos cover things like process flow diagram analysis with AI, equipment databases for industrial plants, asset management tools, and AI-assisted document generation. If any of that sounds relevant to your work, let's talk.
 
 ### Get in touch
 
